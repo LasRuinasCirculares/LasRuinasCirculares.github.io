@@ -3,7 +3,8 @@ title: "ReasoningLens: Hierarchical Visualization and Diagnostic Auditing for La
 collection: publications
 permalink: /publication/reasoninglens/
 date: 2026-06-22
-venue: "arXiv preprint arXiv:2606.23404"
+venue: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP): System Demonstrations"
+venue_short: "EMNLP 2026 (System Demonstrations)"
 authors: "<strong>Jun Zhang</strong>, Jiasheng Zheng, Boxi Cao, Yaojie Lu, Hongyu Lin, Jia Zheng, Xianpei Han, Le Sun"
 excerpt: "An open-source framework for hierarchical visualization and diagnostic auditing of long reasoning chains."
 paperurl: "https://arxiv.org/abs/2606.23404"

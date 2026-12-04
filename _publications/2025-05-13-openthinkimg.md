@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/openthinkimg/
 date: 2025-05-13
 venue: "arXiv preprint arXiv:2505.08617"
+venue_short: "arXiv 2025"
 authors: "Zhaochen Su, Linjie Li, Mingyang Song, Yunzhuo Hao, Zhengyuan Yang, <strong>Jun Zhang</strong>, Guanjie Chen, Jiawei Gu, Juntao Li, Xiaoye Qu, Yu Cheng"
 excerpt: "An end-to-end framework for training vision-language models to reason adaptively with external visual tools."
 paperurl: "https://arxiv.org/abs/2505.08617"

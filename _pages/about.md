@@ -7,43 +7,73 @@ redirect_from:
   - /about.html
 ---
 
-I am **Jun Zhang (张俊)**, currently pursuing an M.Sc. at the Institute of
-Software, Chinese Academy of Sciences (ISCAS), where I work in the Chinese
-Information Processing Laboratory under the supervision of **Hongyu Lin** and
-**Boxi Cao**. I received my bachelor's degree in Artificial Intelligence from
-Soochow University. My earlier research focused on temporal reasoning and
-multimodal agentic reinforcement learning; my current work focuses on learning
-dynamics and understanding how knowledge is acquired, represented, and updated
-in large language models. I welcome discussions and collaborations on these
-topics.
+I am **Jun Zhang (张俊)**, a master's student at the Chinese Information
+Processing Laboratory, Institute of Software, Chinese Academy of Sciences
+(ISCAS), advised by **Hongyu Lin** and **Boxi Cao**. I received my bachelor's
+degree in Artificial Intelligence from Soochow University.
+
+<div class="research-list">
+  <div class="research-item">
+    <div class="research-label">Research</div>
+    <p>I study the <strong>learning dynamics of LLM post-training</strong>:
+    how post-training algorithms shape what a model learns, and how to use
+    that understanding to improve the algorithms themselves.</p>
+  </div>
+  <div class="research-item">
+    <div class="research-label">Industry</div>
+    <p>At Kuaishou, I am exploring <strong>self-evolving LLM agents</strong>
+    that improve from real user interactions, with customer service as the
+    testbed.</p>
+  </div>
+  <div class="research-item">
+    <div class="research-label">Earlier</div>
+    <p>I worked on temporal reasoning (<a href="/publication/timo/">Timo</a>,
+    <a href="/publication/cotemporal-reasoning/">CoTempQA</a>), knowledge
+    conflicts (<a href="/publication/conflictbank/">ConflictBank</a>),
+    multimodal agentic RL (<a href="/publication/openthinkimg/">OpenThinkIMG</a>),
+    and diagnosing large reasoning models
+    (<a href="/publication/reasoninglens/">ReasoningLens</a>).</p>
+  </div>
+</div>
+
+I am always happy to discuss these topics and explore collaborations. Feel
+free to reach out by email (<a href="#" class="js-email" data-u="junzhang20030309"
+data-d="gmail.com">junzhang20030309 [at] gmail.com</a>) or
+<a href="/images/wechat-qr.jpg">WeChat</a>.
+
+## Publications
+
+{% assign publications = site.publications | sort: "date" | reverse %}
+<div class="publication-list">
+{% for post in publications %}
+  {% include archive-single.html heading_tag="h3" %}
+{% endfor %}
+</div>
 
 ## Experience
 
 <div class="career-list">
   <div class="career-item">
+    <div class="career-date">Nov. 2026 &ndash; Present</div>
+    <div>
+      <strong>Kuaishou Technology</strong>
+      <span>LLM Research Intern, Foundation Model and Application Team</span>
+      <p>Exploring self-evolving LLM agents for customer service, aiming to
+      improve user conversion in multi-turn conversations.</p>
+    </div>
+  </div>
+  <div class="career-item">
     <div class="career-date">Sep. 2024 &ndash; Dec. 2024</div>
     <div>
       <strong>Baidu</strong>
       <span>Natural Language Processing Intern</span>
-      <p>Worked on data quality improvement and replication experiments for
-      o1-style reasoning, including data curation, validation, and
-      reasoning-oriented workflows.</p>
+      <p>Data quality improvement and replication experiments for o1-style
+      reasoning, including data curation, validation, and reasoning-oriented
+      workflows.</p>
     </div>
   </div>
 </div>
 
-## Research Interests
+## Beyond Research
 
-- LLM Learning Dynamics & Knowledge Mechanisms
-- Agentic Reasoning & Alignment
-
-## Publications
-
-{% assign publications = site.publications | sort: "date" | reverse %}
-{% for post in publications %}
-  {% include archive-single.html heading_tag="h3" %}
-{% endfor %}
-
-## Personal Interests
-
-Outside research, I enjoy running marathons, swimming, and playing badminton.
+I enjoy running marathons, swimming, and playing badminton.

@@ -3,4 +3,23 @@
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
+<!-- Contact helpers: build mailto on click; toggle WeChat QR -->
+<script>
+  document.addEventListener("click", function (e) {
+    var mail = e.target.closest(".js-email");
+    if (mail) {
+      e.preventDefault();
+      window.location.href = "mailto:" + mail.dataset.u + "@" + mail.dataset.d;
+      return;
+    }
+    var wx = e.target.closest(".js-wechat-toggle");
+    if (wx) {
+      e.preventDefault();
+      var qr = wx.parentNode.querySelector(".wechat-qr");
+      qr.hidden = !qr.hidden;
+      wx.setAttribute("aria-expanded", String(!qr.hidden));
+    }
+  });
+</script>
+
 <!-- end custom footer snippets -->

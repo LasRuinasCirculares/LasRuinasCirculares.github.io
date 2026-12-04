@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/cotemporal-reasoning/
 date: 2024-06-13
 venue: "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (ACL), 2024"
+venue_short: "ACL 2024"
 authors: "Zhaochen Su, Juntao Li, <strong>Jun Zhang</strong>, Tong Zhu, Xiaoye Qu, Pan Zhou, Yan Bowen, Yu Cheng, Min Zhang"
 excerpt: "CoTempQA, a benchmark for evaluating how language models understand and reason about concurrent events."
 paperurl: "https://arxiv.org/abs/2406.09072"

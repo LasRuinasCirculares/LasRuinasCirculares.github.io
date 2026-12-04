@@ -36,6 +36,15 @@
       {% if author.email %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].email_label | default: "Email" }}</a></li>
       {% endif %}
+      {% if author.email_user and author.email_domain %}
+        <li class="author__email"><a href="#" class="js-email" data-u="{{ author.email_user }}" data-d="{{ author.email_domain }}"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>{{ author.email_user }} [at] {{ author.email_domain }}</a></li>
+      {% endif %}
+      {% if author.wechat_qr %}
+        <li class="author__wechat">
+          <a href="#" class="js-wechat-toggle" aria-expanded="false"><i class="fab fa-fw fa-weixin icon-pad-right" aria-hidden="true"></i>WeChat</a>
+          <div class="wechat-qr" hidden><img src="{{ author.wechat_qr | prepend: "/images/" | prepend: base_path }}" alt="WeChat QR code" loading="lazy"></div>
+        </li>
+      {% endif %}
 
       <!-- Font Awesome and Academicons icons / Academic websites -->
       {% if author.academia %}

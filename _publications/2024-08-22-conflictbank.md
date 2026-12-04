@@ -4,6 +4,7 @@ collection: publications
 permalink: /publication/conflictbank/
 date: 2024-08-22
 venue: "Advances in Neural Information Processing Systems (NeurIPS), 2024"
+venue_short: "NeurIPS 2024"
 authors: "Zhaochen Su, <strong>Jun Zhang</strong>, Xiaoye Qu, Tong Zhu, Yanshu Li, Jiashuo Sun, Juntao Li, Min Zhang, Yu Cheng"
 excerpt: "A large-scale benchmark for studying conflicts within model knowledge and between models and external evidence."
 paperurl: "https://arxiv.org/abs/2408.12076"

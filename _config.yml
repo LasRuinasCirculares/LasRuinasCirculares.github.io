@@ -14,6 +14,11 @@ author:
   bio: "Master's student at ISCAS, advised by Hongyu Lin and Boxi Cao."
   location: "Beijing, China"
   employer: "Institute of Software, Chinese Academy of Sciences"
+  # Email is shown as "user [at] domain" and only turned into a mailto link
+  # on click, so the full address never appears in the static HTML.
+  email_user: "junzhang20030309"
+  email_domain: "gmail.com"
+  wechat_qr: "wechat-qr.jpg"
   googlescholar: "https://scholar.google.com/citations?user=CE84N3AAAAAJ&hl=en"
   github: "LasRuinasCirculares"
 
